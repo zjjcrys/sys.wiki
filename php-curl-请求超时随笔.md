@@ -54,7 +54,7 @@ var_dump(curl_errno($ch),$info);
 // Close handle
 curl_close($ch);
 ```
-当curl_errno返回28(即超时)时，http_code 初始化值
+当curl_errno返回28(即超时)时，http_code 初始化值 <br>
 curl_errno的意思：https://www.php.net/manual/en/function.curl-errno.php 
 
 
