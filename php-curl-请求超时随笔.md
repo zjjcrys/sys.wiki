@@ -4,7 +4,7 @@
 1.源码安装php<br>
 2.因为curl是php的一个扩展，所以还需要安装扩展</br>
 3.查找源码位置<br>
-'''
+```
 PHP_FUNCTION(curl_getinfo)
 {
 	zval		*zid;
@@ -27,10 +27,10 @@ PHP_FUNCTION(curl_getinfo)
 		   long as there's no 32-bit int overflow. */
 		long l_code;
 		double d_code;
-'''
+```
 4.进行验证 <br>
 
-'''
+```
 <?php
 //phpinfo();
 //exit;
@@ -52,7 +52,7 @@ if(!curl_errno($ch))
 var_dump(curl_errno($ch),$info);
 // Close handle
 curl_close($ch);
-'''
+```
 curl_errno的意思：https://www.php.net/manual/en/function.curl-errno.php 
 
 
