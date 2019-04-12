@@ -28,7 +28,7 @@ PHP_FUNCTION(curl_getinfo)
 		long l_code;
 		double d_code;
 ```
-源码中显示，http_code 初始化为0，当有值返回时，更新。
+源码中显示，http_code 初始化为0，当有值返回时，更新。<br>
 4.进行验证 <br>
 
 ```
