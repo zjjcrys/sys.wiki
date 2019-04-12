@@ -1,7 +1,7 @@
 ### 问题产生
-线上发现curl 请求，接口返回http_code=0,查看了网上的资料,http_code 的大多是冲100 开始，比如：https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Status 对于0只有一句话：unable to access https://www.cnblogs.com/doseoer/p/5623285.html </br>并没有明确的解释。
+线上发现curl 请求，接口返回http_code=0,查看了网上的资料,http_code 的大多是冲100 开始，比如：https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Status 对于0只有一句话：unable to access https://www.cnblogs.com/doseoer/p/5623285.html 并没有明确的解释。
 ### 解决问题
-1.源码安装php</br>
+1.源码安装php<br>
 2.因为curl是php的一个扩展，所以还需要安装扩展</br>
 3.查找源码位置<br>
 '''
@@ -28,7 +28,8 @@ PHP_FUNCTION(curl_getinfo)
 		long l_code;
 		double d_code;
 '''
-4.进行验证<br>
+4.进行验证 <br>
+
 '''
 <?php
 //phpinfo();
